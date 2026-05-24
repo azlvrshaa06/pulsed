@@ -1,0 +1,100 @@
+================================
+   DevEnv Health Checker
+   Tanggal: 24 May 2026 18:05:01
+================================
+
+
+[ Cek PATH ]
+  OK      : /usr/bin ditemukan di PATH
+  OK      : /usr/local/bin ditemukan di PATH
+  OK      : Tidak ada duplikat di PATH
+
+  Detail isi PATH:
+  OK      : /usr/local/sbin
+  OK      : /usr/local/bin
+  OK      : /usr/sbin
+  OK      : /usr/bin
+  OK      : /sbin
+  OK      : /bin
+  OK      : /usr/games
+  OK      : /usr/local/games
+  OK      : /usr/lib/wsl/lib
+  OK      : /mnt/c/WINDOWS/system32
+  OK      : /mnt/c/WINDOWS
+  OK      : /mnt/c/WINDOWS/System32/Wbem
+  OK      : /mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/
+  OK      : /mnt/c/WINDOWS/System32/OpenSSH/
+  OK      : /mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common
+  OK      : /mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR
+  WARNING : /mnt/c/Users/Azalia Varsha/Downloads/mingw-w64-v11.0.0.zip/mingw-w64-v11.0.0/build-aux tidak exist
+  OK      : /mnt/c/MinGW/bin
+  OK      : /mnt/c/Program Files/Git/cmd
+  OK      : /mnt/c/Program Files/nodejs/
+  OK      : /mnt/c/Users/Azalia Varsha/AppData/Local/Microsoft/WindowsApps
+  OK      : /mnt/c/Users/Azalia Varsha/AppData/Local/Programs/Microsoft VS Code/bin
+  OK      : /mnt/c/Flutter26/flutter/bin
+  OK      : /mnt/c/Users/Azalia Varsha/AppData/Roaming/npm
+  WARNING : /snap/bin tidak exist
+
+[1m[ Cek Package ][0m
+  [0;32mOK      [0m: git (git version 2.43.0)
+  [0;32mOK      [0m: curl (curl 8.5.0 (x86_64-pc-linux-gnu) libcurl/8.5.0 OpenSSL/3.0.13 zlib/1.3 brotli/1.1.0 zstd/1.5.5 libidn2/2.3.7 libpsl/0.21.2 (+libidn2/2.3.7) libssh/0.10.6/openssl/zlib nghttp2/1.59.0 librtmp/2.3 OpenLDAP/2.6.10)
+  [0;32mOK      [0m: python3 (Python 3.12.3)
+  [0;32mOK      [0m: gcc (gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0)
+  [0;32mOK      [0m: make (GNU Make 4.3)
+
+[ Cek Permission ]
+  OK      : /home/azaliavarsha26/.bashrc (644) - file konfigurasi shell
+  OK      : /home/azaliavarsha26/.profile (644) - file profile user
+  OK      : Folder .ssh tidak ada (tidak dipakai)
+  OK      : Folder home (750)
+
+[ Cek Disk & Memori ]
+
+  Penggunaan Disk:
+  OK      : /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2 - 0% terpakai
+  OK      : /mnt/wsl - 1% terpakai
+  CRITICAL: /usr/lib/wsl/drivers penuh 96% (limit 90%)
+  OK      : / - 1% terpakai
+  OK      : /mnt/wslg - 1% terpakai
+  OK      : /usr/lib/wsl/lib - 0% terpakai
+  OK      : /init - 1% terpakai
+  OK      : /run - 1% terpakai
+  OK      : /run/lock - 0% terpakai
+  OK      : /run/shm - 0% terpakai
+  OK      : /mnt/wslg/versions.txt - 1% terpakai
+  OK      : /mnt/wslg/doc - 1% terpakai
+  CRITICAL: /mnt/c penuh 96% (limit 90%)
+  OK      : /mnt/d - 4% terpakai
+  OK      : /run/user/1000 - 1% terpakai
+
+  Penggunaan Memori:
+  Total : 6834 MB
+  Dipakai: 532 MB
+  Bebas : 6273 MB
+  OK      : Memori bebas cukup (6273 MB)
+
+[ Cek Proses ]
+
+  Zombie Process:
+  OK      : Tidak ada zombie process
+
+  Top 5 Proses (CPU tertinggi):
+  root       CPU: 0.0%   MEM: 0.1%   /sbin/init
+  root       CPU: 0.0%   MEM: 0.0%   /usr/lib/systemd/systemd-udevd
+  root       CPU: 0.0%   MEM: 0.0%   /init
+  systemd+   CPU: 0.0%   MEM: 0.1%   /usr/lib/systemd/systemd-resolved
+  root       CPU: 0.0%   MEM: 0.2%   /usr/lib/systemd/systemd-journald
+
+  Top 5 Proses (Memori tertinggi):
+  root       MEM: 0.3%   CPU: 0.0%   /usr/bin/python3
+  root       MEM: 0.2%   CPU: 0.0%   /usr/lib/systemd/systemd-journald
+  systemd+   MEM: 0.1%   CPU: 0.0%   /usr/lib/systemd/systemd-resolved
+  root       MEM: 0.1%   CPU: 0.0%   /sbin/init
+  azaliav+   MEM: 0.1%   CPU: 0.0%   /usr/lib/systemd/systemd
+
+================================
+   Scan selesai.
+================================
+
+Log disimpan di: /home/azaliavarsha26/pulsed/logs/health_20260524_180501.log

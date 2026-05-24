@@ -3,10 +3,18 @@
 DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 source "$DIR/config.cfg"
 
-echo "================================"
-echo "   Pulsed"
-echo "   Tanggal: $(date '+%d %B %Y %H:%M:%S')"
-echo "================================"
+# warna
+RED='\033[0;31m'
+YELLOW='\033[1;33m'
+GREEN='\033[0;32m'
+CYAN='\033[0;36m'
+BOLD='\033[1m'
+NC='\033[0m'
+
+echo -e "${BOLD}================================${NC}"
+echo -e "${BOLD}   Pulsed${NC}"
+echo -e "   $(date '+%d %B %Y %H:%M:%S')"
+echo -e "${BOLD}================================${NC}"
 echo ""
 
 source "$DIR/modules/path.sh"
@@ -16,12 +24,13 @@ source "$DIR/modules/disk.sh"
 source "$DIR/modules/service.sh"
 
 echo ""
-echo "================================"
-echo "   Scan selesai."
-echo "================================"
+echo -e "${BOLD}================================${NC}"
+echo -e "${BOLD}   Scan selesai.${NC}"
+echo -e "${BOLD}================================${NC}"
 echo ""
 
-read -p "Jalankan auto-fix? [y/N] " confirm
+echo -ne "${CYAN}Jalankan auto-fix? [y/N] ${NC}"
+read confirm
 if [ "$confirm" = "y" ] || [ "$confirm" = "Y" ]; then
   source "$DIR/fixer.sh"
 else
@@ -29,9 +38,8 @@ else
 fi
 
 echo ""
-echo "Menyimpan log..."
-LOG_DIR="$DIR/logs"
+echo -e "${CYAN}Menyimpan log...${NC}"
 TIMESTAMP=$(date +"%Y%m%d_%H%M%S")
-LOG_FILE="$LOG_DIR/health_$TIMESTAMP.log"
+LOG_FILE="$DIR/logs/health_$TIMESTAMP.log"
 ./report.sh > "$LOG_FILE" 2>&1
-echo "Log disimpan di: $LOG_FILE"
+echo -e "${GREEN}Log disimpan di: $LOG_FILE${NC}"
